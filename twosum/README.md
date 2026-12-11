@@ -10,5 +10,5 @@ Criamos dois laços de repetição aninhados, o primeiro - Initial - começa no 
                     return [initial,final]
                 else: 
                     continue 
-``
+```
 Solução 0(n)
